@@ -17,7 +17,7 @@
 ### build/kernel/kleaf/bazel.WORKSPACE contents ###
 load("//build/kernel/kleaf:workspace.bzl", "define_kleaf_workspace")
 
-define_kleaf_workspace(common_kernel_package = "//kernel/xiaomi/sm8750")
+define_kleaf_workspace(common_kernel_package = "//kernel/xiaomi/sm8750", include_remote_java_tools_repo = True)
 
 # Optional epilog for analysis testing.
 load("//build/kernel/kleaf:workspace_epilog.bzl", "define_kleaf_workspace_epilog")
